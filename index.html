@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>مدينة الخبر</title>
+<style>
+/* الخطوط والألوان الفاخرة */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: #f4f9f4;
+    color: #033d0f;
+}
+
+header {
+    background: linear-gradient(90deg, #065f46, #10b981);
+    text-align: center;
+    padding: 25px 20px;
+    position: relative;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.5em;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    background-color: #047857;
+    box-shadow: inset 0 -1px 0 rgba(255,255,255,0.2);
+}
+
+nav a {
+    color: white;
+    padding: 16px 24px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    background-color: #10b981;
+    transform: scale(1.05);
+    border-radius: 8px;
+}
+
+main {
+    padding: 30px 20px;
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #065f46;
+    text-align: center;
+    font-size: 2em;
+    margin-bottom: 25px;
+    border-bottom: 3px solid #10b981;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+p, li {
+    line-height: 1.8;
+    font-size: 1.1em;
+}
+
+ul {
+    padding-left: 25px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #065f46;
+    color: gold;
+    font-size: 1.2em;
+    font-weight: bold;
+    letter-spacing: 1px;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.2);
+}
+
+main img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 15px auto;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: transform 0.4s, box-shadow 0.4s;
+}
+
+main img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.5);
+}
+
+/* Hamburger menu */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    position: absolute;
+    top: 25px;
+    right: 20px;
+}
+
+.hamburger div {
+    width: 30px;
+    height: 3px;
+    background-color: white;
+    margin: 6px 0;
+    transition: 0.4s;
+}
+
+/* Photo gallery */
+.photo {
+    margin-bottom: 40px;
+    text-align: center;
+    background-color: #e6f2e6;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+}
+
+.photo:hover {
+    transform: translateY(-5px);
+}
+
+.photo h3 {
+    color: #047857;
+    margin-bottom: 12px;
+    font-size: 1.5em;
+}
+
+.photo p {
+    color: #033d0f;
+    margin-top: 8px;
+    font-size: 1.1em;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+    }
+    nav.active {
+        display: flex;
+    }
+    header h1 {
+        font-size: 2em;
+    }
+    .hamburger {
+        display: flex;
+    }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>مدينة الخبر</h1>
+    <div class="hamburger" onclick="toggleMenu()">
+        <div></div>
+        <div></div>
+        <div></div>
+    </div>
+</header>
+
+<nav id="navMenu">
+    <a href="#about">عن المدينة</a>
+    <a href="#attractions">المعالم</a>
+    <a href="#gallery">معرض الصور</a>
+</nav>
+
+<main>
+<section id="about">
+<h2>عن المدينة</h2>
+<p>الخبر مدينة ساحلية جميلة تقع في المنطقة الشرقية من المملكة العربية السعودية، وتشتهر بمينائها وجمال شواطئها، وتعد مركزًا سياحيًا وتجاريًا مهمًا يعكس الطابع الوطني للمملكة.</p>
+</section>
+
+<section id="attractions">
+<h2>المعالم</h2>
+<ul>
+<li>كورنيش الخبر</li>
+<li>المجمعات التجارية</li>
+<li>أبراج المدينة</li>
+<li>الواجهة البحرية</li>
+</ul>
+</section>
+
+<section id="gallery">
+<h2>معرض الصور</h2>
+
+<div class="photo">
+<h3>كورنيش الخبر</h3>
+<img src="corniche.jpg" alt="كورنيش الخبر">
+<p>كورنيش الخبر يمتد على طول الساحل ويعد من أهم معالم المدينة السياحية والترفيهية.</p>
+</div>
+
+<div class="photo">
+<h3>المجمع التجاري</h3>
+<img src="mall.jpg" alt="المجمع التجاري">
+<p>أبرز المولات في المدينة حيث التسوق والترفيه تحت سقف واحد.</p>
+</div>
+
+<div class="photo">
+<h3>أبراج المدينة</h3>
+<img src="tower.jpg" alt="أبراج المدينة">
+<p>أبراج الخبر المميزة تشكل جزءاً من أفق المدينة وتضفي لمسة عصرية.</p>
+</div>
+
+</section>
+</main>
+
+<footer>
+مدينة الخبر فخر المنطقة الشرقية
+</footer>
+
+<script>
+function toggleMenu() {
+    const nav = document.getElementById('navMenu');
+    nav.classList.toggle('active');
+}
+</script>
+
+</body>
+</html>
